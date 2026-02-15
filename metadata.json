@@ -1,0 +1,7 @@
+{
+  "name": "Atlas: Your AI Companion",
+  "description": "A sophisticated male AI assistant with a reactive face, powered by Gemini Live for real-time natural conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
